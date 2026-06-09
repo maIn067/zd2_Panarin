@@ -1,0 +1,31 @@
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.csproj.AssemblyReference.cache
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\MainWindow.g.cs
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\App.g.cs
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ_MarkupCompile.cache
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ_MarkupCompile.lref
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\bin\Debug\UP_2_LINQ.exe.config
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\bin\Debug\UP_2_LINQ.exe
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\bin\Debug\UP_2_LINQ.pdb
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\MainWindow.baml
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.g.resources
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.Properties.Resources.resources
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.csproj.GenerateResource.cache
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.csproj.CoreCompileInputs.cache
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.exe
+C:\Users\шерстяной батат\Desktop\zd2_panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.pdb
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\bin\Debug\UP_2_LINQ.exe.config
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\bin\Debug\UP_2_LINQ.exe
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\bin\Debug\UP_2_LINQ.pdb
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.csproj.AssemblyReference.cache
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.exe.config
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\MainWindow.g.cs
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\App.g.cs
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ_MarkupCompile.cache
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ_MarkupCompile.lref
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\MainWindow.baml
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.g.resources
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.Properties.Resources.resources
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.csproj.GenerateResource.cache
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.csproj.CoreCompileInputs.cache
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.exe
+C:\Users\st310-07\Desktop\zd2_Panarin\UP_2_LINQ\UP_2_LINQ\obj\Debug\UP_2_LINQ.pdb
